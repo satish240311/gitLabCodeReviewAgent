@@ -1,0 +1,6 @@
+{
+  "name": "MergeLens — GitLab Code Review Agent",
+  "description": "Automated GitLab Merge Request code review agent powered by Gemini, featuring live unified diff inspection, inline discussion posting, and exportable CI/CD agent scripts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
